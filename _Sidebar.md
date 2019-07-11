@@ -1,7 +1,5 @@
 **API Users**
 
-***
-
 * [UserLogin](https://github.com/blupybusiness/jubera_api/wiki/UserLogin)
 * [UserNew](https://github.com/blupybusiness/jubera_api/wiki/UserNew)
 * [UserList](https://github.com/blupybusiness/jubera_api/wiki/UserList)
@@ -10,8 +8,6 @@
 
 
 **API Supplier**
-
-***
 
 * [SupplierNew](https://github.com/blupybusiness/jubera_api/wiki/SupplierNew)
 * [SupplierList](https://github.com/blupybusiness/jubera_api/wiki/SupplierList)
