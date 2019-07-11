@@ -1,4 +1,4 @@
-> © 2019, Blupy Business
+© 2019, Blupy Business
 
 **Kantor**
 
