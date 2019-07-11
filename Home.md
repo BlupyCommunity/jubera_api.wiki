@@ -2,26 +2,7 @@ Jubera API merupakan API (application programming interface) untuk sistem inform
 penjualan dan laporan laba rugi. Target pengguna yang akan menggunakan aplikasi ini 
 adalah pengguna yang memiliki bisnis pibadi level awal dan menengah.
 
-### Dokumentasi API
-
-- [Jubera API Documentations](https://gitlab.com/jubera-app/jubera_api/wikis/Jubera-API)
-
-### Spesifikasi Kebutuhan
-
-- Linux Ubuntu 18.04 (varian linux) `sangat direkomendasikan`.
-- Mac OS
-- Windows 8, 10
-- Python 3.6
-
-### Dependensi
-
-- Aplikasi Admin Jubera
-
-
-
 ### Instalasi 
-
-> Disarankan menggunakan virtualenv.
 
 Clone API Jubera lalu masuk ke direktori project:
 
@@ -39,4 +20,33 @@ Jalankan server:
 
 ```
 $ python manage.py runserver
+```
+
+Untuk dokumentasi lebih lengkap silahkan navigasi menu API di sebelah kanan.
+
+
+### Lisensi 
+
+```
+MIT License
+
+Copyright (c) 2019 Blupy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
