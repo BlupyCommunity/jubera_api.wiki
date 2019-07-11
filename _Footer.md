@@ -1,10 +1,3 @@
-© 2019, Blupy Business
+© 2019, Blupy
 
-**Kantor**
-
-```
-Jl. Kartika No. 56
-Kembangan, Meruya Utara
-Jakarta Barat
-Indonesia, 11620
-```
+Blupy adalah rangkaian aplikasi bisnis sumber terbuka (opensource) yang mencakup semua kebutuhan bisnis personal Anda.
