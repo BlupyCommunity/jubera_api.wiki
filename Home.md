@@ -1,6 +1,5 @@
 Jubera API merupakan API (application programming interface) untuk sistem informasi pembelian, 
-penjualan dan laporan laba rugi. Target pengguna yang akan menggunakan aplikasi ini 
-adalah pengguna yang memiliki bisnis pibadi level awal dan menengah.
+penjualan dan laporan laba rugi. 
 
 ### Instalasi 
 
