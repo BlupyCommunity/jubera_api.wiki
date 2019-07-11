@@ -1,4 +1,4 @@
-### API Users
+**API Users**
 
 ***
 
@@ -9,7 +9,7 @@
 * [UserUpdate](https://github.com/blupybusiness/jubera_api/wiki/UserUpdate)
 
 
-### API Supplier
+**API Supplier**
 
 ***
 
