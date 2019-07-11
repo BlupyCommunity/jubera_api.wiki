@@ -13,3 +13,13 @@
 * [SupplierList](https://github.com/blupybusiness/jubera_api/wiki/SupplierList)
 * [SupplierDetail](https://github.com/blupybusiness/jubera_api/wiki/SupplierDetail)
 * [SupplierUpdate](https://github.com/blupybusiness/jubera_api/wiki/SupplierUpdate)
+
+
+**API Product**
+
+* [ProductNew](https://github.com/blupybusiness/jubera_api/wiki/ProductNew)
+* [ProductList](https://github.com/blupybusiness/jubera_api/wiki/ProductList)
+* [ProductDetail](https://github.com/blupybusiness/jubera_api/wiki/ProductDetail)
+* [ProductUpdate](https://github.com/blupybusiness/jubera_api/wiki/ProductUpdate)
+
+
